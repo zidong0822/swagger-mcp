@@ -1,0 +1,24 @@
+{
+  "server": {
+    "name": "swagger-mcp-server",
+    "version": "1.0.0",
+    "description": "Swagger 2.0 MCP服务器"
+  },
+  "swagger": {
+    "filePath": "./swagger.json",
+    "validateSchema": true,
+    "allowRemoteUrl": true,
+    "urlTimeout": 10000,
+    "cacheRemoteSpec": true
+  },
+  "http": {
+    "timeout": 30000,
+    "userAgent": "Swagger-MCP-Server/1.0.0",
+    "maxRetries": 3,
+    "retryDelay": 1000
+  },
+  "logging": {
+    "level": "info",
+    "enableConsole": true
+  }
+}

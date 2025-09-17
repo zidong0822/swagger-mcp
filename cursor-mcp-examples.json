@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "swagger-mcp-petstore": {
+      "command": "npx",
+      "args": ["swagger-mcp@latest", "--url", "https://petstore.swagger.io/v2/swagger.json"]
+    },
+    "swagger-mcp-local": {
+      "command": "npx", 
+      "args": ["swagger-mcp@latest"]
+    },
+    "swagger-mcp-custom": {
+      "command": "npx",
+      "args": ["swagger-mcp@latest", "--swagger", "https://your-api.com/swagger.json"]
+    }
+  }
+}
