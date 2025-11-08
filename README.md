@@ -2,6 +2,10 @@
 
 这是一个基于 Model Context Protocol (MCP) 的服务器，可以自动将 Swagger 2.0 API 规范转换为 MCP 工具，让 AI 助手能够直接调用 REST API。
 
+<a href="https://glama.ai/mcp/servers/@zidong0822/swagger-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@zidong0822/swagger-mcp/badge" alt="Swagger Server MCP server" />
+</a>
+
 ## 功能特性
 
 - 🔄 **自动转换**: 自动将 Swagger 2.0 规范转换为 MCP 工具
